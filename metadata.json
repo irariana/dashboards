@@ -1,0 +1,6 @@
+{
+  "name": "Dashboards Power BI",
+  "description": "Galerie minimaliste de tableaux de bord Power BI et Microsoft Fabric.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
